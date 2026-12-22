@@ -75,7 +75,7 @@
                         - generic [ref=e96]: 97%
                       - paragraph [ref=e97]: Positive Reviews
               - generic [ref=e98]:
-                - paragraph [ref=e99]: 47 Patients already consulted this week
+                - paragraph [ref=e99]: 38 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e101] [cursor=pointer]:
                   - img "book appointment" [ref=e102]
                   - text: Book Free Consultation
@@ -95,7 +95,7 @@
                         - generic [ref=e121]: 100%
                       - paragraph [ref=e122]: Positive Reviews
               - generic [ref=e123]:
-                - paragraph [ref=e124]: 59 Patients already consulted this week
+                - paragraph [ref=e124]: 35 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e126] [cursor=pointer]:
                   - img "book appointment" [ref=e127]
                   - text: Book Free Consultation
@@ -115,7 +115,7 @@
                         - generic [ref=e146]: 99%
                       - paragraph [ref=e147]: Positive Reviews
               - generic [ref=e148]:
-                - paragraph [ref=e149]: 30 Patients already consulted this week
+                - paragraph [ref=e149]: 57 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e151] [cursor=pointer]:
                   - img "book appointment" [ref=e152]
                   - text: Book Free Consultation
@@ -155,7 +155,7 @@
                         - generic [ref=e196]: 99%
                       - paragraph [ref=e197]: Positive Reviews
               - generic [ref=e198]:
-                - paragraph [ref=e199]: 32 Patients already consulted this week
+                - paragraph [ref=e199]: 48 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e201] [cursor=pointer]:
                   - img "book appointment" [ref=e202]
                   - text: Book Free Consultation
@@ -175,7 +175,7 @@
                         - generic [ref=e221]: 99%
                       - paragraph [ref=e222]: Positive Reviews
               - generic [ref=e223]:
-                - paragraph [ref=e224]: 58 Patients already consulted this week
+                - paragraph [ref=e224]: 57 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e226] [cursor=pointer]:
                   - img "book appointment" [ref=e227]
                   - text: Book Free Consultation
@@ -195,7 +195,7 @@
                         - generic [ref=e246]: 99%
                       - paragraph [ref=e247]: Positive Reviews
               - generic [ref=e248]:
-                - paragraph [ref=e249]: 49 Patients already consulted this week
+                - paragraph [ref=e249]: 56 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e251] [cursor=pointer]:
                   - img "book appointment" [ref=e252]
                   - text: Book Free Consultation
@@ -215,7 +215,7 @@
                         - generic [ref=e271]: 99%
                       - paragraph [ref=e272]: Positive Reviews
               - generic [ref=e273]:
-                - paragraph [ref=e274]: 39 Patients already consulted this week
+                - paragraph [ref=e274]: 47 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e276] [cursor=pointer]:
                   - img "book appointment" [ref=e277]
                   - text: Book Free Consultation
@@ -235,7 +235,7 @@
                         - generic [ref=e296]: 99%
                       - paragraph [ref=e297]: Positive Reviews
               - generic [ref=e298]:
-                - paragraph [ref=e299]: 30 Patients already consulted this week
+                - paragraph [ref=e299]: 58 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e301] [cursor=pointer]:
                   - img "book appointment" [ref=e302]
                   - text: Book Free Consultation
@@ -255,7 +255,7 @@
                         - generic [ref=e321]: 98%
                       - paragraph [ref=e322]: Positive Reviews
               - generic [ref=e323]:
-                - paragraph [ref=e324]: 33 Patients already consulted this week
+                - paragraph [ref=e324]: 56 Patients already consulted this week
                 - button "book appointment Book Free Consultation" [ref=e326] [cursor=pointer]:
                   - img "book appointment" [ref=e327]
                   - text: Book Free Consultation
